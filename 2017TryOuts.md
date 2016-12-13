@@ -1,6 +1,6 @@
 FRC Team 4930 2016-2017 Programming Sub-Team Tryouts
 
-Welcome! To qualify for the programming sub-team you must minimally submit part one and part two to GitHub using your own GitHub account. If you do not current have a GitHub account you will need to create one. I will only accept submissions through GitHub. Also, you should not spend more than one hour total. I expect that you will be able to do the entire Tryout on your own, but you are free to ask other students for help. However you must turn in your own work.
+Welcome! To qualify for the programming sub-team you must minimally submit part one, part two, and part four using your own GitHub account. If you do not current have a GitHub account you will need to create one. I will only accept submissions as defined below. Also, you should not spend more than one hour total. I expect that you will be able to do the entire Tryout on your own, but you are free to ask other students for help. However you must turn in your own work.
 
 PART ONE
 
@@ -22,9 +22,10 @@ PART FOUR
 
 Finally, within Slack I would like you to send me (jonkiddy) a private message which contains a link to your “Programming-Tryout” GitHub repo.
 
-PART FIVE (optional, sorta)
+PART FIVE (optional)
 
 At some point in your break I’d like for each of you to look into PID Controllers. We’ll be using a PID control loop this year to control some robot functions. The math isn’t as important as the concept. Here is a decent introduction into the concept: 
+
 https://www.youtube.com/watch?v=XfAt6hNV8XM
 
 See you in 2017!
