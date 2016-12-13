@@ -14,7 +14,7 @@ Using Eclipse write a program in Java that accepts user input via the command li
 
 You may find this video helpful: https://www.youtube.com/watch?v=QvwWnKhsi0s
 
-PART THREE
+PART THREE (optional)
 
 Create an account on Chief Delphi https://www.chiefdelphi.com/forums. Add the file “chiefdelphi.txt” to the “Programming-Tryout” GitHub repository. Within this file add two lines. The first line is your Chief Delphi account username, the second line is a link to a forum post on Chief Delphi that you find interesting. I suggest you take a look at the Programming section.
 
