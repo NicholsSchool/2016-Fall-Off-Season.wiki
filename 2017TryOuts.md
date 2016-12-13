@@ -1,6 +1,6 @@
 FRC Team 4930 2016-2017 Programming Sub-Team Tryouts
 
-Welcome! To qualify for the programming sub-team you must minimally submit part one, part two, and part four using your own GitHub account. If you do not currently have a GitHub account you will need to create one. I will only accept submissions as defined below. Also, you should not spend more than one hour total. I expect that you will be able to do the entire Tryout on your own, but you are free to ask other students for help. However you must turn in your own work.
+Welcome! To qualify for the programming sub-team you must minimally submit part one, part two, and part four using your own GitHub account. If you do not currently have a GitHub account you will need to create one. I will only accept submissions as defined below. Also, you should not spend more than one hour total working through this document. I suspect that you will be able to do the entire Tryout on your own, however you are free to ask other students for help. You must turn in your own work.
 
 PART ONE
 
