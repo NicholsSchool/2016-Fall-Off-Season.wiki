@@ -24,7 +24,7 @@ Finally, within Slack I would like you to send me (jonkiddy) a private message w
 
 PART FIVE (optional)
 
-At some point in your break I’d like for each of you to look into PID Controllers. We’ll be using a PID control loop this year to control some robot functions. The math isn’t as important as the concept. Here is a decent introduction into the concept: 
+At some point during your winter break I’d like for each of you to look into PID Controllers. We’ll be using a PID control loop this year to control some robot functions. The math isn’t as important as the concept. Here is a decent introduction into the concept: 
 
 https://www.youtube.com/watch?v=XfAt6hNV8XM
 
