@@ -4,7 +4,7 @@ Welcome! To qualify for the programming sub-team you must minimally submit part 
 
 PART ONE
 
-Create a new GitHub repository named “Programming-Tryout” under your own GitHub account (not a part of Nichols GitHub account). Add a file called “README.md” to the root of the repository. Commit a 200 word essay which answers the following question:
+Create a new GitHub repository named “Programming-Tryout” under your own GitHub account (not a part of the Nichols GitHub organizational account). Add a file called “README.md” to the root of the repository. Commit a 200 word essay which answers the following question:
 
 “Why do you want to be a part of Team 4930’s programming sub-team?”
 
