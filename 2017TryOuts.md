@@ -10,7 +10,7 @@ Create a new GitHub repository named “Programming-Tryout” under your own Git
 
 PART TWO
 
-Using Eclipse write a program in Java that accepts user input via the command line. The input is to accept one string and one number. The output is to print out the string on line 1,  print out the string in reverse order on line 2, print out the total number of characters on line 3, finally print out the result of the number modulus 10 on the last line. Add your solution as Main.java in the “Programming-Tryout” GitHub repository you created earlier.
+Using Eclipse write a program in Java that accepts user input via the command line. The input is to accept one string and one number. The output is to print out the string on line 1,  print out the string in reverse order on line 2, print out the total number of characters in the string on line 3, finally print out the result of the number modulus 10 on the last line. Add your solution as Main.java in the “Programming-Tryout” GitHub repository you created earlier.
 
 You may find this video helpful: https://www.youtube.com/watch?v=QvwWnKhsi0s
 
